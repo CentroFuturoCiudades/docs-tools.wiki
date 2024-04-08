@@ -1,6 +1,5 @@
 [[Home]]
 
 [[Herramientas]]
-
 * [[Poetry]]
 * [[black]]
