@@ -1,1 +1,0 @@
-Este repositorio contiene documentación de las herramientas que se utilizan para desarrollar los distintos proyectos del Centro para el Futuro de las Ciudades. 
